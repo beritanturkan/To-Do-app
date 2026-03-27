@@ -1,16 +1,97 @@
-# test
+# ✅ Görevlerim — Flutter To-Do App
 
-A new Flutter project.
+Şık, minimal ve kullanımı kolay bir Flutter yapılacaklar uygulaması. Koyu tema, öncelik sistemi ve sezgisel arayüzüyle günlük görev takibini kolaylaştırır.
 
-## Getting Started
 
-This project is a starting point for a Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
+## ✨ Özellikler
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- 🌙 **Koyu Tema** — Göz yormayan, modern koyu renk paleti
+- 🎯 **Öncelik Sistemi** — Her göreve Düşük / Orta / Yüksek öncelik atama
+- 📊 **İlerleme Çubuğu** — Tamamlanan görevleri anlık takip et
+- 📝 **Not Desteği** — Görevlere açıklama notu ekleyebilme
+- 👆 **Kaydırarak Sil** — Sağdan sola kaydırarak hızlıca silme
+- 📁 **Tamamlananlar Bölümü** — Biten görevler ayrı bir listede toplanır
+- 🧹 **Toplu Temizleme** — Tüm tamamlananları tek seferde sil
+- 🕐 **Dinamik Selamlama** — Saate göre Günaydın / İyi öğlenler / İyi akşamlar
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 🏗️ Proje Yapısı
+
+```
+lib/
+├── main.dart                  # Uygulama giriş noktası
+├── models/
+│   └── todo.dart              # Todo veri modeli & Priority enum
+├── providers/
+│   └── todo_provider.dart     # State yönetimi (ChangeNotifier)
+├── screens/
+│   └── home_screen.dart       # Ana ekran
+├── theme/
+│   └── app_theme.dart         # Renkler ve tema tanımlamaları
+└── widgets/
+    ├── add_todo_sheet.dart    # Görev ekleme bottom sheet
+    └── todo_card.dart         # Görev kartı bileşeni
+```
+
+---
+
+## 🚀 Kurulum
+
+### Gereksinimler
+
+- [Flutter SDK](https://flutter.dev/docs/get-started/install) `>=3.0.0`
+- Dart `>=3.0.0`
+
+### Adımlar
+
+```bash
+# Repoyu klonla
+git clone https://github.com/kullanici-adin/todo-app.git
+cd todo-app
+
+# Bağımlılıkları yükle
+flutter pub get
+
+# Uygulamayı başlat
+flutter run
+```
+
+---
+
+## 📦 Bağımlılıklar
+
+| Paket | Versiyon | Kullanım |
+|-------|----------|----------|
+| [provider](https://pub.dev/packages/provider) | ^6.1.2 | State yönetimi |
+
+---
+
+## 🎨 Tasarım Sistemi
+
+| Değişken | Renk | Kullanım |
+|----------|------|----------|
+| `bg` | `#0F0F14` | Arka plan |
+| `surface` | `#1A1A24` | Kart yüzeyleri |
+| `accent` | `#E8C547` | Vurgu rengi, FAB, progress |
+| `lowPriority` | `#4ECDC4` | Düşük öncelik |
+| `mediumPriority` | `#E8C547` | Orta öncelik |
+| `highPriority` | `#FF6B6B` | Yüksek öncelik |
+
+---
+
+## 🛠️ Kullanılan Teknolojiler
+
+- **Flutter** — Cross-platform UI framework
+- **Provider** — Hafif ve sade state yönetimi
+- **Material 3** — Modern tasarım dili
+
+---
+
+## 📄 Lisans
+
+Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.
+
+---
+
